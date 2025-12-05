@@ -1,0 +1,1306 @@
+{
+    "channels": {
+        "channel": [
+            {
+                "callsign": "5MAXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c6dc4d77-8cc4-4de1-9b69-8b27577c49c2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "A&EHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6e1ae46f-40ab-44ee-b20e-d4508363a65e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KGO",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/05cf8bea-a1c4-4f97-b1b8-6c67b4383588/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ACCNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4adb6040-f730-4e88-be8c-742a12943915/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ACCUHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a368c1d1-d258-4e80-9448-b9ef3a8271c7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "AMAXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/bf3ed883-db9f-40d0-afaa-77ca71911e24/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ALTalt",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2723937d-fe56-4ebb-bdb2-047118a55418/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ALTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7b4405c7-5cdd-4248-a399-1859e74652ab/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "AMCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b428862c-08fc-47d1-98f4-7cc8bdbf0c31/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "AMCPLS",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/41d6d859-3dd5-406f-9fa3-1fa25de472c7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "AHCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/bca90090-7f85-4e55-ba11-ae184874a02d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "APLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2022d13f-d2c5-44bd-9e92-041d33c18c49/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ASPHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/181271ae-0aa6-4974-83e2-c80759427ae3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "WGBP_text",
+                "url": {}
+            },
+            {
+                "callsign": "SNPT1HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7ae9a96c-cda3-42da-9851-bfb916ae4c39/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "AXSTV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/44483b11-87ac-4da6-a420-538a462f45e0/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSCIN2HD_text",
+                "url": {}
+            },
+            {
+                "callsign": "BSCINHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/adb0f3e1-83e7-41f3-99f2-4cca04b70126/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSDOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2d65625a-e82e-4779-8af5-f587d25176e2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSDTeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8efe96c0-d979-44e3-bea2-c6daf9ff9837/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSDTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6a81e0fc-9a39-4d2c-af48-d6f407d58f94/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSFLOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/120f040a-8037-411d-97f6-4606ed4df815/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSFLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a83153d4-8b3b-481d-aa73-1c24f88c9c59/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STOOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b8cb12ee-66df-400b-9131-0308cae00992/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSGLeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f5fab9b4-4d14-4598-abbb-53c4d5cc7aad/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSGLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f82df400-2fb0-4d2b-8cb1-d7dad5135181/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSMWOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2e745fef-0dd5-40dc-9efb-7fc0b7c57bfd/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSMWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/49ac4ef4-7d37-47a5-8b7a-2aa5f101d508/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSNO1OM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/33bdaae8-a265-4cfc-9fdd-f4aad69cdc14/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSNORHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/edc70feb-4fce-48cc-95f2-b9c6f3c87c1f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSOHOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6fe192ff-8493-4eb6-ad04-9552e60b7886/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSOHHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d2526e64-69bd-49e6-a71b-ded130bc65b3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSS4OMHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7edeb031-12d0-4424-ab82-5d9b5aef89da/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSS4HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b6cbbea9-322b-4f34-b592-f38601574c0b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSSOK1H",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/970e0bb2-db17-4fa8-8911-8f6000e97f31/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSSOK2H",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/30bba476-5f7d-4a6f-bac6-4faa511759b2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSOKHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8dbe8bf9-5f7b-4802-a7fd-a8da35a96a76/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSSDOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/cd975114-c32e-4a57-9ba8-fc48a1aea15f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSDHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7b9d1017-0710-467e-bf02-dacd163d5ec3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSPTOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/23aea6b5-14d0-478f-84cd-a4628797c34d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6e75b2f0-0211-47ff-8977-716a8bcfde07/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSSOOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/906e8e85-ec67-47e4-8678-3244aca1953a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSOe2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0e3fb1f0-2a22-4edb-bf3c-2a819f3791ab/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSOe3HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/355dcba6-f214-40a8-a5db-34dc004ad94c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSOHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a043ae0a-2cdc-4162-b8d3-40d7a392b7e7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSSEOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d6fc6af9-708f-4adb-9595-4617038d269b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSEe3HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c631d164-d3ec-4665-a81b-9bac2ad5ead0/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSEHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3d242837-d8ba-4a80-9b17-b4f43bb00db4/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSSWOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b5904e5d-60a9-4d6a-ae11-67fc6899071a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSSWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/70ba6bf3-5c0f-4d1c-a5fd-5bfaa9c9cef7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSSNOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f8156dfa-cb26-4730-80ce-f08b4fc08022/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSUNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/ac746804-7046-443e-bdb4-2fa16b08d7a7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSWOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/870d3551-2665-4c21-95fd-bfd86fb46816/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSWSTeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c9057d4e-7000-4b13-946e-775744d0a716/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSWSTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/bee9bd3a-6782-47fc-9527-bdcc25b2d010/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FSWIOM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/69b8913d-314c-4611-9427-c67ae6d58561/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BSWIHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/fa399648-0193-4506-9842-d1dbfaa1fdc1/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BBCAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f0651d6c-09c5-46a9-a168-cfc86e01cdc7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BBCN",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/38fa4074-8901-45d1-be15-2fcaf7e54f24/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BETHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/89c5c432-4596-47ef-a801-1b0308ba6994/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BETWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4acb50cc-b347-45c1-941c-50d65fb25271/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BTNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9a1380bd-3201-4fdd-a46e-c71a0453c87a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BTVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9d556827-6bb0-4e70-b843-1ae390321e74/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "Bounce",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/82539a74-53de-49ba-bcb4-1a43775803f9/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "BRVOHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/83249ad9-5836-4d16-a5f7-9cc2a42032c9/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CNeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b58935e4-74c0-4d19-aa0c-d0557d716f2b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CBSSNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2945210e-6289-4402-be3a-6704b027ec50/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KPIX",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2b45510f-62d1-473c-90da-7a6f968132e1/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MAXeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/577da2f8-1c59-4297-8956-c24d30b1d967/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MAXLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6a2752b0-1ce4-494f-9788-7931e8222025/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MAXwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0e9a6483-c7e1-4cb1-9e51-dda1ead5b966/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CLEOTV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d3349098-3608-45d6-8efb-24ebae2be28c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CMTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c1a35106-2d20-4b58-bcfe-906cdb19197d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CNBCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c3cfa12b-f991-4ace-9438-62ace1ac535a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CNNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/519a0379-3e00-4a61-8581-56f5bf7488a2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "COMTVH",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6bc2e297-8940-4561-9071-994328392946/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "COMHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5070bc2e-dd69-4dee-98b4-a4c5e3b1fd7b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "COMWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6aec9a4e-7824-4869-b75f-fb1c648d207e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "COOKHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9d882605-20d3-4ff3-b6e1-03139d4f1e11/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CIHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/000a4fef-16ba-4a86-8a45-ca4ac4d30684/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KPYX",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/066dd636-0d33-44e3-a8f9-51b265d2e0f6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "DSTRHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5972cb2f-63d7-47fb-bec3-e1f956f15ceb/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "DESTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6903683f-175f-4289-bec6-1de345090173/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "LIVE4K",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d3820a93-e2a6-43f5-955f-9fdcd7ff0724/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "LIVE4K2",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d5f110de-8708-4331-9ee0-0b85c7f48217/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "DSCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4d2c2d58-cb18-44fe-8f9b-96637b1aac60/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "DFCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/300563d0-a917-4813-be4e-1a800bd5331d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "DISeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8ef7ede4-94b2-44c3-bced-ecf138fe1c9b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "DSJRHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b49573ad-cf93-4c89-81dd-c06ce57822f2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "DXDHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b7c1fb6b-0eb7-4fa9-b7e0-1005f699fbb6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "E!HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b587c1f5-49ec-4006-b806-9073e5f53d50/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ESPNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d1f76753-8507-4df5-bdeb-77ce20690d9d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ESPN2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/fa09c7bf-b0bd-4976-9bab-c7e2c5021ade/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ESNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c7385ebe-0068-4c7a-8c84-2146862d2694/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ESPNUHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/78a8f90a-df4f-4fcf-be56-df27539c5ac4/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FDTVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/29f35d32-a695-40de-9fbb-56d5c0204822/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FM HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3bc5e947-4d01-498c-a9d9-0e08bd42ab7f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "foodHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b6258d16-2f69-4846-abc7-b3947eea6e2b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FBNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d6bf4706-2005-419a-a168-bb7bc464d20f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KTVU",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/26708c87-dfaa-453c-bceb-a165b1b90087/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FNCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/e286a88a-9068-45ff-a81d-929b9455b557/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FS1HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f86aec47-ea18-4de2-8f67-38384c91102a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KICU_text",
+                "url": {}
+            },
+            {
+                "callsign": "FOXSOUL",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6e4cfd3d-56dd-4463-8f48-9620c2e6ab5d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FRFMHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/33ad289e-84cc-462f-bfee-26531b95d443/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FS2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c710ec79-d8e0-4100-ae61-ab296cbb1fc0/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FUELFUB",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/cff1891b-b09a-4b79-9d89-28754383976e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "fuseHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/97c42c68-6aca-4e70-8368-381efcb10cbf/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/af2ab375-0902-4865-acb5-61df66acca5b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FXMHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d7088b74-3db2-4672-825e-6c7cb8ff41ec/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FXXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d48f198b-6a0f-4d53-9749-222e38f8847b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FYIHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6d1cd9b3-d125-4e87-a37f-0309c1459f8a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "GALAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/851e06c6-a83a-4d33-a19d-bb726a9a955f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "GolfHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/35621fc9-1d39-49c7-bdef-4c182d3d07fa/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "GFAMHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7d74cbcf-0ae9-4981-b7ba-9dde99194efa/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "GSNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/11cc055c-6f49-4c2e-b391-f96b7ac8e7d7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HALLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/cb4259f1-c227-41e7-8542-1d08a47cf49d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HLDRM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/ccd6fd6a-c746-44de-bbc2-05e31ecfd851/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HMMHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c56bfe8a-9078-4646-9b33-ba89e2efa9cb/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HBOeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4fc097f1-e123-4b41-b302-faf4e7d82118/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HBOFeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7fe9d32a-0313-4ee6-911f-9ed6e42ee8dc/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HBOLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/efe03e4e-1994-4716-a74d-8948f01c856e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HB2eHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/51cfd7f4-0f6e-4c9b-b2ec-646afb3f7d93/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HBOCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/703c22aa-7be9-43b4-a3fb-d828479bc421/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HBSeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5beb41da-ff97-42af-a31f-3787ee6878b6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HBOwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6da0d147-0635-4fe0-a003-19c6dc089af5/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HBOZHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9cc69dee-d1f4-4f2d-a646-657b2ddbc5f7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HB2wHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c4256331-1604-417d-9c37-6dba5513ef98/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HGTVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b7669e3c-2916-4b8c-b40d-6266e791ab57/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HISTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8dc85473-5c44-444f-8ee3-f3ad6da10329/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HLNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8d1c72f6-99db-4279-a5b2-183f92c53a61/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HSNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a58a86bb-07f4-4c61-bdd0-eb61afa1d82b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HSNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f7351b75-b3bb-4932-8e80-340afa957c41/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "HDNM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/bb69566a-8bcb-46a4-badb-1e6705d4041b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "IFCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9e89d8ee-9678-4378-988f-09665f91f1c2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "IMPACT",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2845f7ff-fdd9-4de7-80e2-884c39e7d7f3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "INSPHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3c6a1eea-d513-4ed7-b467-dcde66069d31/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "IACHD_text",
+                "url": {}
+            },
+            {
+                "callsign": "IACHD_text",
+                "url": {}
+            },
+            {
+                "callsign": "IDHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1dd9b3b8-12fe-4821-9cef-0f5adbd4b0e5/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "IONEHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/175bd340-10e5-49e4-ae44-c479e4784c38/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "JC HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1d36c051-d7cd-42a5-8a79-5c9ceac2fca8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ABCwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f7a30314-2f97-4fba-a293-db97cac8262a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CBSwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b2ef58c3-fe74-4da6-a1f9-8da54760a310/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NBCwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f51589d0-374c-423f-874c-eee8d9c44f87/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FOXwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6e4cf914-7e73-4c69-8d10-54e7812423f7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "LIFEHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d1dd879a-5790-454f-9104-39432f4859c6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "LMNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7da4a06b-ca37-4123-8994-b3794b673df6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "LHNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/940180da-7917-48f1-ac82-383eae9afc71/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MAGNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/43847d39-8406-487a-b232-8ceea451186e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MASNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8e4f3326-9bf2-46df-a128-92df7f3e8919/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MASN2",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/fd7bb93b-6935-4eb7-bf9f-e7b7546f60b7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MAVTVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/21e41317-1a4e-4302-b43e-b916fa1e7534/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "METV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/038e34a5-d895-44cb-81da-f5d0b860fd06/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MLBNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c8e2cc18-4320-4f21-8a59-68c2f33c0c05/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MLBHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/23d4fb04-2b56-4a9e-9066-47022a5e164f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MLBHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/47c10a14-e199-4bdf-82ef-78deb343d8d8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MNMT2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d69fe447-2e99-4fe1-a888-7af281700185/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MNMTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/335e1127-3daa-4187-9869-ccf1e2d2a606/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MMAXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/45cdfc9d-1228-4b50-8987-7c82db99f1ba/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/32f60ebb-2e14-4265-b5bf-1c63f1d58f7c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MovMAX",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d9ce30f2-a74d-4f3d-9883-abb1a3cda196/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MSGHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/ad7c110d-65a0-43b0-93f1-29d695c10901/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MSGALT-1",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5e2df6ea-3021-4cd5-a3bb-8710e97fa73f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MSGALT-2",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9c6e69b3-e20b-490f-a382-109a9798642c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MSGALT-3",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6e57ff28-45ae-4136-926e-f2bcb4cf4921/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MSGSNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2f03db29-3914-4b6e-a37b-ba2b34811ff8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MSNBC",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7188780b-f344-4cb6-8ebc-7c7937a02004/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MTVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6bb1b774-c06c-44e1-a316-5d41c63229e0/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MTVLV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/40d3f0f0-6504-4d54-b5dd-3ba65f2bb4e1/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MTVWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/e3190daa-5f8a-41e8-b8ff-0d9eae7bb347/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "MTV2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5fa9cee6-c5e0-4efd-8035-23dd470c2f3d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NGWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/86732c76-8068-44b3-9c89-f39523208b9c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NGCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/cba2a67f-9cae-41e0-a27e-9444c979b689/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NBAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/10627bc1-89a2-4c00-bf92-8851d96e1b98/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KNTV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/53d381bd-ed74-49ed-9602-fd73f1845b3e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSBAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b0b06816-dd9f-41be-8004-4b2c39065d19/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSBA+2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d0cac0bf-467d-4acd-add9-0b7836171829/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSBa+HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/eb8988a5-c8e5-47c2-b120-4f765eab3d85/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSBAPlusHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/737ccfce-e1c3-4d1c-a731-7905e0035c8f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSB+HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a107b385-f66a-4fe2-a311-533cd040e74f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NBSBHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/022da6da-eb29-4975-b0e5-1ba83b768312/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSCAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1d6aba71-5282-4f56-8acf-2a2aff938b0f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSCAalt",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1dc41f1c-7380-4bf8-a4b5-13f688b48fd6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSCA+HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b7191f70-378b-47d4-8e7e-83ee6414b6ac/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSCAalt2",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/16e41d2f-f7e1-4a11-b655-a71de3b6d027/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NSCHHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1a6be6ca-c05f-4780-b4bc-4a2610291dc6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NCHaHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a3a2bb42-bc27-41b8-a92c-88cdaef06203/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NC2aHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/93b95a0b-3ecc-4406-98d9-5975b3310d69/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NC+2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1961dd61-e6d0-4510-b8b6-a56fcba0d2ce/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NESNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a758c1e7-0d3b-4c07-8b9f-e00850387cb9/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NESNPLUS",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5900f38f-1973-4a53-9168-980fa39474ab/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NEWSMXH",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/dd85480a-4cf2-446c-ab67-3deb7ea00581/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NwsNnHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5576b285-b115-44e1-9789-1803ab7091fd/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NXT-HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/bcf92b51-1468-4e05-ba16-cd2b17a6194b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NFLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b9b1b688-8d78-4580-8913-e98fe3bd9b05/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NFLNRZ",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1f16d48c-530d-446f-a759-2d7c7a8a527a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHKWJ",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/46906881-e27c-472d-9beb-abd4e47b7ca1/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/028e8e6c-3ecd-4248-a436-1f3284a3f955/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/013d35ca-a926-4a6a-9298-1c987bce588b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5cd71954-f428-4d13-8aec-320cea6651c3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/64dcc587-f000-4595-b534-5d11b6b8f287/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/85daa8c4-9bce-49d7-895c-209f4b83f0f5/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5c65454d-b1c8-4977-86e9-3195c13c9d63/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5be8e1c0-8db4-4a5e-9ed1-4151456407e7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/839b9767-115c-4ec3-be3f-0b25c214ede7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/93437531-5393-4ef6-b14e-c63367b8044a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/56073966-d192-492e-9689-b581bf590b25/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/66bb184a-7b11-4f22-86c0-a0777942ac55/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/5b4a0c00-1932-4fc0-991f-37bf15545d54/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/435bf3d9-3fbb-4c9a-ad15-d94891958295/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/81857112-f3b8-4605-97d6-3b191c912b39/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7b04b9a0-0478-4d5b-a831-961f1b9bca85/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2cc0ba2d-ebc4-46d0-bf3d-a128fdb79c84/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c0f8a7ec-660c-4097-8050-93c1490d286d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a8d1b168-75a5-46e1-ab7c-64ba5315cebc/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/7dd3a808-de4a-46bf-8358-c5e8754c26a3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NHLaHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/ac5a3584-c71a-4cbc-84dc-655406891cf7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NKJRHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0ae8d67d-2284-4e26-a2f9-4ba1b2819ff9/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "NIKeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/18ee6c13-d93a-4f79-bd02-21bd18b052a3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "OUTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f33c61e3-1697-4307-a30f-cf2af76bed69/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "OVTVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9e44efca-a796-4d96-a15f-25c0e75f90ce/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "OWNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f1082500-8827-43bd-a782-583a56f5b2db/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "OXGNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2b054eaf-3dd6-4178-9a91-5dd02f58791a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHOwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a78c644e-08a0-47d7-ada2-9d0251f556e8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "PARHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/35132820-6521-4eb9-9ccf-1dd42de1a5c3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "PBS KIDS",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/46c15402-92e9-4aee-9b2d-e8512c33696a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KQED",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/e1096297-863c-4e75-a251-51ffe580a39d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KRCB",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c23e2839-4d9b-41ea-b4b6-bbf8b62a070b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "POPHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2fb0e133-7cd4-4817-bbc3-9698566f491e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "QVCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/352ed336-6f24-4801-8a2d-711bf8e86317/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "QVCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4d7c01e5-531f-41c3-96d6-ce67ea400cec/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "QVCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b57ae0e3-b95d-4583-9d9a-41b78bd4f49a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "REELZHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a5f102f9-b54d-4431-b702-053fd4c7616e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "RVLTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8fff1531-0549-4bf4-8bd0-8e52ce8545e3/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "RFDHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/33b33049-4d09-4ad9-8c25-b1862f8a7600/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "RTNWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/51560801-0d3a-414e-ba0b-83e209976eb8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "RTNWPlusHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9f1d8b6a-2dc9-4999-a399-21ce7d5da79b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KCNS_text",
+                "url": {}
+            },
+            {
+                "callsign": "KEMO_text",
+                "url": {}
+            },
+            {
+                "callsign": "KKPX",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c5f594df-5281-4666-85a8-d9fc5903511e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KOFY_text",
+                "url": {}
+            },
+            {
+                "callsign": "KPJK_text",
+                "url": {}
+            },
+            {
+                "callsign": "KQEH",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0865dd3c-f7f5-4231-be80-d579d68c618c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KQSL_text",
+                "url": {}
+            },
+            {
+                "callsign": "KRON",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a7577a7a-81a8-4a85-802d-14648046f294/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KTLN_text",
+                "url": {}
+            },
+            {
+                "callsign": "SCIHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/96c2990a-a4f4-4009-8076-a62ee28ae061/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SCNTV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/336feaf4-0c3f-4b91-b903-81d2694ba296/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SECHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3c8abb32-1002-4118-a3b2-2201be88fe5a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHOPLC",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2f0d7833-e695-43a7-8432-82812cdfc532/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHOPLC",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f8e95634-bf63-429f-99fe-b4c229b03ce2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHRTTV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/9cf938f5-e2c1-4909-9536-918305eb4f23/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHOeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0bba36e4-7802-43c0-ad3f-cc0ff064a518/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHO2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/23e1c6f4-81ce-4cbd-948b-93619740b339/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "EXTRHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a0652edf-0255-4cd0-b19a-3593673ea6f8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHOFAM",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6d7bde13-2992-4f23-8b3d-ec02eaa17d4f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHNXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/4128313f-fce9-474d-b5fe-c709c4e1e07d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHOCSEHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/463bedb2-ce78-4c4e-9c3b-9b13fdee54cd/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SHOBETH",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/095db592-0d0e-4f05-92cb-29c23525ac62/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SMTHHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b7dd0c3c-d22b-4a6b-b360-dcaf56deab7f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SONYHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3517dc60-418a-4d0a-8a0e-4be262dd27ee/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SCHN2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/0771b5ec-a6d7-4a98-8b03-dbe42a9ca3e8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SCHNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/73507e54-57e2-4ca8-b815-845aebaa8ec7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SCHN2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/ceb40004-5a65-4a23-8d8c-6349225e2059/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SPSNHDa",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a6776631-3200-4a17-8b8b-2a0aba570e3e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SNLAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/268359f2-6a3b-4625-979b-b099bdfcbba7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SPSNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8c4620bb-bdd2-4917-b94a-b7e9484a8239/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SPSNHDa",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d4d5226d-a464-4630-a38f-1addb17c472c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SMXHD_text",
+                "url": {}
+            },
+            {
+                "callsign": "SMXHD_text",
+                "url": {}
+            },
+            {
+                "callsign": "SPOGRID",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/28cb5863-af10-473d-9625-fb6fd2206fe6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SNPTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/19bc7c01-8abf-402c-94f1-6fe02df48c36/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SNPT2HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/deb7b6c7-e1fb-43d0-9243-c0b30119b25c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SEACHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/42d7c5c9-84fb-4a90-b2b6-624e4cf46637/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STZKHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a159f96b-b98b-4772-af97-dff13b11a0d2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STZCIHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/78487d44-75e4-42a9-9a43-2c3ea9736d3e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STZCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c7cca5a8-98ee-44bb-9af6-91aa79e37652/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SENCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/676e4861-8f11-40d9-9285-a78455472b29/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STRZHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2b80c0fe-0670-4a20-977e-83e8658c1678/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STZEHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6e5f46ea-3381-4436-9f8c-478fdf4a2ab6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STZBHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d539400e-8ef3-4c0d-9673-5ad31347dae5/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "STZwHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a5362726-4133-4233-89e6-459b8f435810/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SUNDHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f56626d5-7461-4408-91f6-8d235b884be6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "SyfyHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/f859a25e-eb37-4fde-bc34-612d415b8bb2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TMHOME",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/91732881-6d5e-48c9-bde5-6ae4496e2598/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TMTRAVEL",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/08b29152-16a7-4cd4-bd22-f34eec8fea27/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TBSHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/86528a42-ae4e-405c-8fae-c567c1ed70df/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TBSWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/385801f7-606a-457d-8116-e1a73cf77484/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TCMHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/6b20b8de-3094-48f4-ad7b-4eecc2f8d48a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KSTS",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/52907a7f-06aa-42a2-80d3-defe56686105/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TNNSHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d33d363d-4144-4aae-be5d-debebeef2b0d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "WEAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/56f08371-563d-4910-8b4f-147e829104e5/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TMCeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3078897a-8da3-4a0f-b5e1-19aac06a1c0d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TMCXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/15d23b4b-a9df-4094-ba16-cebfca650cd1/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TheFirst",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/80c25768-273c-4298-a307-a6255e60cf7f/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "GRIOTV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c546d353-7526-4d4d-9cf3-e7afefad7f44/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TMAXHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/48338a58-883f-4c70-b946-08bef542e323/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TLCHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/be9b2996-ae6c-4161-b99b-6158e6d2b798/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TNTHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3c10db4e-98ac-40c0-a301-661504f60588/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TNTWHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/fb089f4f-0b1a-481c-adb1-d624884f51f2/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TRAVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/088ffb78-2fed-4ebb-bf13-bf009d0700d7/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TBNHD_text",
+                "url": {}
+            },
+            {
+                "callsign": "truTVHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/1b10de5e-3e3b-488f-9740-bec197244114/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TUDNHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/94f6ccab-c0c4-4011-b060-5f7205dc8528/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TVJ",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a119d741-4acd-454b-bcf4-e73f8f55b04e/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TVLDHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/a22a1e02-fb9b-4d64-b9e8-2ce5eac89d6d/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "TV1HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/8c312c97-15af-45d1-b754-9770c854f177/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "UMasHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/dad499f5-14e2-43f8-a98a-333022817223/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KFSF",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3a413cbf-a02b-4d08-b3f7-265f4acbd48b/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "UKIDSH",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/dd6bcabb-6534-4b06-804f-986e69b5d8b6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "UVSOHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/b0453ac3-7a84-462d-8ef0-c1d66810b72c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "UNIeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/94f35e95-f0d6-4967-874e-234e4ceaae8c/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "KDTV",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/861fcb8b-d03b-45d3-a383-a8eeeb847db6/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "USAHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/214a502e-c54a-4b61-8904-b4ce37c1e38a/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "VH1HD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/3e229de3-9fb0-4f09-8a0c-4c88b4c61614/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "VICEHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/2e991d96-3ca5-41f6-8ec1-6db7bd9f4371/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "ABCeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/ec38798e-ed88-43b5-8e1b-182c280945b8/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "CBSeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c1c37837-0e6e-4000-be5a-c2461e4a00c1/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "WeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/d38f1910-a0af-4933-8a89-fd100277c0b0/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "WILLOW",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/c17cd3d2-0549-44f3-845b-0f39eb194ce4/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "WILLXT",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/42fb56a2-5a5a-456c-8846-71f0941d0ea5/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "WILLXT_text",
+                "url": {}
+            },
+            {
+                "callsign": "NBCeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/51220e77-5010-4812-bc7f-b22d99b455a1/chlogo-clb-guide/60/45"
+            },
+            {
+                "callsign": "FOXeHD",
+                "url": "https://dfwfis.prod.dtvcdn.com/catalog/image/imageserver/v1/service/channel/29878ad9-e93b-4b30-9d3f-cf04ca853914/chlogo-clb-guide/60/45"
+            }
+        ]
+    }
+}
